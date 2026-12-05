@@ -1,0 +1,14 @@
+{
+  "name": "相続相談カルテ",
+  "short_name": "相続カルテ",
+  "description": "相続相談の受付から聞き取り・敷地の調査・提案・空き家管理までを記録する、ささき建設の業務アプリ。",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#22303f",
+  "lang": "ja",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
