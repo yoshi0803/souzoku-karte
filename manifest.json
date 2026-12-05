@@ -1,7 +1,7 @@
 {
-  "name": "相続相談カルテ",
-  "short_name": "相続カルテ",
-  "description": "相続相談の受付から聞き取り・敷地の調査・提案・空き家管理までを記録する、ささき建設の業務アプリ。",
+  "name": "家づくり相談カルテ",
+  "short_name": "家づくりカルテ",
+  "description": "暮らしのヒアリング、家計、資金計画、ライフプラン、相続を家族ごとに記録する、ささき建設の業務アプリ。",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#fbfaf6",
